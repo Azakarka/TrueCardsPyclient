@@ -1,0 +1,10 @@
+{
+    "Theories": {
+        "PlansTheory": {},
+        "NormalExecSpeedup": {},
+        "QError": {},
+        "EarlyInjection": {},
+        "SubqueriesExecutionTime": {},
+        "Coverage": {}
+    }
+}

@@ -1,0 +1,5 @@
+matplotlib>=3.5
+numpy>=2.4.4
+ydb>=3.0
+pandas>=3.0.2
+dacite>=1.9.2

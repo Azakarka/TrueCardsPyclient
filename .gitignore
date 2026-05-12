@@ -1,0 +1,6 @@
+.venv
+debug_plan
+py_out
+pyclient_out
+py_out_backup
+__pycache__
